@@ -16,6 +16,7 @@ I study automation at [Technische Hochschule Deggendorf (THD)](https://www.th-de
 | --- | --- | --- | --- |
 | 01 | [Data centre cooling diagnostics](01-Cooling-Diagnostics/) | How quickly can a detector identify a blocked filter, a coolant leak or a slowing fan? | MATLAB |
 | 02 | [Intelligent data centre cooling](02-Intelligent-Data-Centre-Cooling/) | How much fan energy can a predictive controller save, and when does it reach its limit? | MATLAB |
+| 03 | [Semiconductor wafer temperature control](03-Wafer-Temperature-Control/) | Can an average temperature of 100°C hide a hot centre and a cold edge? | MATLAB |
 
 ## Project 01 · Where did the extra seven seconds go?
 
@@ -34,6 +35,14 @@ Over 15 simulated minutes, predictive control used **63.19% less fan energy** th
 [![Six rack temperatures and fan commands during a stress test. The hottest rack reaches 29.13°C at full fan speed.](02-Intelligent-Data-Centre-Cooling/SmartCooling.gif)](02-Intelligent-Data-Centre-Cooling/)
 
 [Read the case study](02-Intelligent-Data-Centre-Cooling/) · [See the performance chart](02-Intelligent-Data-Centre-Cooling/Performance.png) · [Watch the 23-second replay](02-Intelligent-Data-Centre-Cooling/SmartCooling.mp4)
+
+## Project 03 · Can an average hide a hot spot?
+
+At 120 seconds the average wafer temperature was **100.00°C** to two decimal places. The centre was at 116.90°C and the edge at 88.25°C. Giving the outer heater its own feedback reduced the final temperature spread from **28.65°C to 2.86°C** in the standard simulation.
+
+[![Animated temperature maps comparing one heater zone with three during an edge cooling disturbance.](03-Wafer-Temperature-Control/WaferControl.gif)](03-Wafer-Temperature-Control/)
+
+[Read the case study](03-Wafer-Temperature-Control/) · [Inspect the dashboard](03-Wafer-Temperature-Control/WaferDashboard.png) · [Watch the 14-second replay](03-Wafer-Temperature-Control/WaferControl.mp4)
 
 ## Academic use and attribution
 
