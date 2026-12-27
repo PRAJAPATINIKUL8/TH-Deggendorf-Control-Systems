@@ -17,6 +17,7 @@ I study automation at [Technische Hochschule Deggendorf (THD)](https://www.th-de
 | 01 | [Data centre cooling diagnostics](01-Cooling-Diagnostics/) | How quickly can a detector identify a blocked filter, a coolant leak or a slowing fan? | MATLAB · [NikulCoolingDiagnostics.m](01-Cooling-Diagnostics/NikulCoolingDiagnostics.m) |
 | 02 | [Intelligent data centre cooling](02-Intelligent-Data-Centre-Cooling/) | How much fan energy can a predictive controller save, and when does it reach its limit? | MATLAB · [NikulSmartCooling.m](02-Intelligent-Data-Centre-Cooling/NikulSmartCooling.m) |
 | 03 | [Semiconductor wafer temperature control](03-Wafer-Temperature-Control/) | Can an average temperature of 100°C hide a hot centre and a cold edge? | MATLAB · [NikulWaferControl.m](03-Wafer-Temperature-Control/NikulWaferControl.m) |
+| 04 | [Data centre UPS and emergency power management](04-UPS-Emergency-Power/) | Can pausing flexible work keep critical servers powered through a delayed generator start? | [Dashboard](04-UPS-Emergency-Power/UPSDashboard.png) · [Replay](04-UPS-Emergency-Power/UPSReplay.mp4) |
 
 ## Project 01 · Where did the extra seven seconds go?
 
@@ -43,6 +44,12 @@ At 120 seconds the average wafer temperature was **100.00°C** to two decimal pl
 [![Animated temperature maps comparing one heater zone with three during an edge cooling disturbance.](03-Wafer-Temperature-Control/WaferControl.gif)](03-Wafer-Temperature-Control/)
 
 [Read the case study](03-Wafer-Temperature-Control/) · [Inspect the dashboard](03-Wafer-Temperature-Control/WaferDashboard.png) · [Watch the 14-second replay](03-Wafer-Temperature-Control/WaferControl.mp4)
+
+## Project 04 · What if the generator starts late?
+
+In a synthetic 75-second wait for generator power, pausing flexible work kept the critical load online. The baseline lost **15 seconds** of critical service. The trade-off was **40 additional seconds** without flexible service.
+
+[Read the case study](04-UPS-Emergency-Power/) · [View the independent animation](04-UPS-Emergency-Power/UPSReplay.gif) · [Watch the 20-second replay](04-UPS-Emergency-Power/UPSReplay.mp4)
 
 ## Academic use and attribution
 
