@@ -1,5 +1,9 @@
 # 03 · Semiconductor wafer temperature control
 
+**Main MATLAB file** · [NikulWaferControl.m](NikulWaferControl.m)
+
+Choose **Download raw file** on GitHub, open the file in MATLAB and click **Run**. Use **Run stress** to switch scenarios.
+
 **How much can a single temperature reading hide?** At the end of the standard simulation, the area-weighted average rounded to the target of 100.00°C. The centre was at **116.90°C** and the edge at **88.25°C**.
 
 ![Standard run showing the two temperature maps and their changing spreads during 120 simulated seconds.](WaferControl.gif)

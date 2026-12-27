@@ -2,6 +2,10 @@
 
 # 02 · Intelligent data centre cooling
 
+**Main MATLAB file** · [NikulSmartCooling.m](NikulSmartCooling.m)
+
+Choose **Download raw file** on GitHub, open the file in MATLAB and click **Run**. Use **Run stress test** to switch scenarios.
+
 Can a fan controller save electricity while keeping six rack inlets cool? I compared a predictive controller with a fixed 90% fan speed under the same simulated heat loads.
 
 ## Stress test replay

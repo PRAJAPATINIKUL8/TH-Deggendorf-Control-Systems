@@ -12,11 +12,11 @@ I study automation at [Technische Hochschule Deggendorf (THD)](https://www.th-de
 
 ## Project index
 
-| No. | Mini-project | Engineering question | Tools |
+| No. | Mini-project | Engineering question | Tools and main files |
 | --- | --- | --- | --- |
-| 01 | [Data centre cooling diagnostics](01-Cooling-Diagnostics/) | How quickly can a detector identify a blocked filter, a coolant leak or a slowing fan? | MATLAB |
-| 02 | [Intelligent data centre cooling](02-Intelligent-Data-Centre-Cooling/) | How much fan energy can a predictive controller save, and when does it reach its limit? | MATLAB |
-| 03 | [Semiconductor wafer temperature control](03-Wafer-Temperature-Control/) | Can an average temperature of 100°C hide a hot centre and a cold edge? | MATLAB |
+| 01 | [Data centre cooling diagnostics](01-Cooling-Diagnostics/) | How quickly can a detector identify a blocked filter, a coolant leak or a slowing fan? | MATLAB · [NikulCoolingDiagnostics.m](01-Cooling-Diagnostics/NikulCoolingDiagnostics.m) |
+| 02 | [Intelligent data centre cooling](02-Intelligent-Data-Centre-Cooling/) | How much fan energy can a predictive controller save, and when does it reach its limit? | MATLAB · [NikulSmartCooling.m](02-Intelligent-Data-Centre-Cooling/NikulSmartCooling.m) |
+| 03 | [Semiconductor wafer temperature control](03-Wafer-Temperature-Control/) | Can an average temperature of 100°C hide a hot centre and a cold edge? | MATLAB · [NikulWaferControl.m](03-Wafer-Temperature-Control/NikulWaferControl.m) |
 
 ## Project 01 · Where did the extra seven seconds go?
 

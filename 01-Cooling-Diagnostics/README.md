@@ -2,6 +2,10 @@
 
 # 01 · Data centre cooling diagnostics
 
+**Main MATLAB file** · [NikulCoolingDiagnostics.m](NikulCoolingDiagnostics.m)
+
+Choose **Download raw file** on GitHub, open the file in MATLAB and click **Run**. Use **Run stress test** to switch scenarios.
+
 A server rack is getting warmer. Is the filter blocked, is coolant escaping, or is a fan slowing down? I used a six-minute MATLAB simulation to compare how quickly a detector could distinguish those three faults.
 
 ## Alarm replay
