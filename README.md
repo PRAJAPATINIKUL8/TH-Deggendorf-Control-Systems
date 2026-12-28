@@ -18,6 +18,7 @@ I study automation at [Technische Hochschule Deggendorf (THD)](https://www.th-de
 | 02 | [Intelligent data centre cooling](02-Intelligent-Data-Centre-Cooling/) | How much fan energy can a predictive controller save, and when does it reach its limit? | MATLAB · [NikulSmartCooling.m](02-Intelligent-Data-Centre-Cooling/NikulSmartCooling.m) |
 | 03 | [Semiconductor wafer temperature control](03-Wafer-Temperature-Control/) | Can an average temperature of 100°C hide a hot centre and a cold edge? | MATLAB · [NikulWaferControl.m](03-Wafer-Temperature-Control/NikulWaferControl.m) |
 | 04 | [Data centre UPS and emergency power management](04-UPS-Emergency-Power/) | Can pausing flexible work keep critical servers powered through a delayed generator start? | [Dashboard](04-UPS-Emergency-Power/UPSDashboard.png) · [Replay](04-UPS-Emergency-Power/UPSReplay.mp4) |
+| 05 | [Intelligent semiconductor cleanroom control](05-Semiconductor-Cleanroom-Control/) | Can airborne particles exceed the study threshold while room pressure stays positive? | [Dashboard](05-Semiconductor-Cleanroom-Control/Dashboard.png) · [Replay](05-Semiconductor-Cleanroom-Control/Cleanroom.mp4) |
 
 ## Project 01 · Where did the extra seven seconds go?
 
@@ -50,6 +51,12 @@ At 120 seconds the average wafer temperature was **100.00°C** to two decimal pl
 In a synthetic 75-second wait for generator power, pausing flexible work kept the critical load online. The baseline lost **15 seconds** of critical service. The trade-off was **40 additional seconds** without flexible service.
 
 [Read the case study](04-UPS-Emergency-Power/) · [View the independent animation](04-UPS-Emergency-Power/UPSReplay.gif) · [Watch the 20-second replay](04-UPS-Emergency-Power/UPSReplay.mp4)
+
+## Project 05 · Does positive pressure guarantee clean air?
+
+In a synthetic cleanroom stress test, feedback kept pressure positive and reduced peak particle concentration by **46.15%**. The room still spent **48 seconds** above the study threshold.
+
+[Read the case study](05-Semiconductor-Cleanroom-Control/) · [View the independent animation](05-Semiconductor-Cleanroom-Control/Cleanroom.gif) · [Watch the 20-second replay](05-Semiconductor-Cleanroom-Control/Cleanroom.mp4)
 
 ## Academic use and attribution
 
