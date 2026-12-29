@@ -1,12 +1,14 @@
-[← Control Systems Mini-Projects](../)
+# Intelligent data centre cooling
 
-# 02 · Intelligent data centre cooling
+Nikul Prajapati , M.Sc. Electrical Engineering and Information Technology (Automation), TH Deggendorf.
 
-**Main MATLAB file** · [NikulSmartCooling.m](NikulSmartCooling.m)
+## Project description
 
-Choose **Download raw file** on GitHub, open the file in MATLAB and click **Run**. Use **Run stress test** to switch scenarios.
+This simulation compares predictive fan control with a fixed fan speed of 90%. Both strategies use the same synthetic heat loads for six racks. The comparison tracks fan energy and the time that any inlet exceeds 28 °C.
 
-Can a fan controller save electricity while keeping six rack inlets cool? I compared a predictive controller with a fixed 90% fan speed under the same simulated heat loads.
+## Running the project
+
+Download [NikulSmartCooling.m](NikulSmartCooling.m) and open it in MATLAB. Select **Run** to start the dashboard. Select **Run stress test** to switch scenarios.
 
 ## Stress test replay
 
@@ -31,20 +33,18 @@ This dashboard replays an independent calculation of the MATLAB model. Each fram
 
 Both runs cover 15 minutes. Energy reductions use unrounded totals and refer only to the six fan banks. Warning time counts an interval once if any rack exceeds 28°C.
 
-## Why the temperature still rose
+## Fan speed limit
 
 Every two seconds, the controller uses a model fitted to synthetic data to forecast each rack’s inlet temperature one minute ahead. It selects the lowest fan setting predicted to finish at or below 26.5°C. If none qualifies, it commands full speed.
 
-At **10 minutes 10 seconds**, Rack 1 reached **29.13°C** with its fan already at **100%**. The controller had no fan speed left to add. In the stress run, predictive control lowered the peak by 1.40°C but shortened time above the warning level by only 10 seconds.
+At 10 minutes 10 seconds, Rack 1 reached 29.13°C with its fan already at 100%. The controller had no fan speed left to add. In the stress run, predictive control lowered the peak by 1.40°C but shortened time above the warning level by only 10 seconds.
 
 ![At 610 seconds, Rack 1 is at 29.13°C with its fan at 100%. Rack 6 is also over the warning threshold.](StressDashboard.png)
 
-The next question I would test is whether shifting some of the heat load away from Rack 1 reduces the warning time while keeping fan energy low.
+## Testing and limitations
 
-## Scope
+The results were calculated independently. Native MATLAB execution remains unverified. The model uses a fixed supply temperature and synthetic loads. The stress case exceeds the highest heat input used for calibration. The fitted model and the simulated racks share similar assumptions, so these results do not predict savings in a working facility.
 
-The model uses a fixed supply temperature and synthetic loads. The stress case exceeds the highest heat input used for calibration. The fitted model and the simulated racks share similar assumptions, so these results do not predict savings in a working facility.
+## Use of AI
 
----
-
-Nikul Prajapati , M.Sc. Electrical Engineering and Information Technology (Automation), TH Deggendorf.
+AI tools helped edit this README.
