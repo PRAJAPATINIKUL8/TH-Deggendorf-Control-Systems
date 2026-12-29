@@ -1,12 +1,14 @@
-[← Control Systems Mini-Projects](../)
+# Data centre cooling diagnostics
 
-# 01 · Data centre cooling diagnostics
+Nikul Prajapati , M.Sc. Electrical Engineering and Information Technology (Automation), TH Deggendorf.
 
-**Main MATLAB file** · [NikulCoolingDiagnostics.m](NikulCoolingDiagnostics.m)
+## Project description
 
-Choose **Download raw file** on GitHub, open the file in MATLAB and click **Run**. Use **Run stress test** to switch scenarios.
+A blocked filter, a coolant leak and a slowing fan can all raise rack temperature. This six-minute MATLAB simulation compares the signals that identify each fault and measures the time between fault onset and detection.
 
-A server rack is getting warmer. Is the filter blocked, is coolant escaping, or is a fan slowing down? I used a six-minute MATLAB simulation to compare how quickly a detector could distinguish those three faults.
+## Running the project
+
+Download [NikulCoolingDiagnostics.m](NikulCoolingDiagnostics.m) and open it in MATLAB. Select **Run** to start the dashboard. Select **Run stress test** to switch scenarios.
 
 ## Alarm replay
 
@@ -44,14 +46,12 @@ An alarm that remains active briefly after a fault clears counts as a classifica
 
 <img src="LeakDetection.png" width="600" alt="The flow difference first exceeds 0.41 litres per second after 4 seconds in the standard run and 11 seconds under stress. Two further readings confirm each alarm.">
 
-The first crossing came at **4 seconds** in the standard run and **11 seconds** under stress. The detector then waited for two more samples in each case. Shortening that confirmation period could save at most two seconds in these runs.
+The first crossing came at 4 seconds in the standard run and 11 seconds under stress. The detector then waited for two more samples in each case. Shortening that confirmation period could save at most two seconds in these runs.
 
-I would next test a range of thresholds against slower leaks and longer fault-free periods. That would show whether an earlier warning comes at the cost of more false alarms.
+## Testing and limitations
 
-## Limits
+The results were calculated independently. Native MATLAB execution remains unverified. Each scenario includes one occurrence of each fault with no overlap. The results describe synthetic signals. They do not establish reliability or safe operating limits for real cooling equipment.
 
-Each scenario includes one occurrence of each fault with no overlap. The results describe synthetic signals. They do not establish reliability or safe operating limits for real cooling equipment.
+## Use of AI
 
----
-
-Nikul Prajapati , M.Sc. Electrical Engineering and Information Technology (Automation), TH Deggendorf.
+AI tools helped edit this README.
