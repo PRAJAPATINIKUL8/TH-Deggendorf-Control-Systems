@@ -15,6 +15,7 @@ These simulations use synthetic data to study cooling, temperature control and b
 | 03 | [Wafer temperature control](03-Wafer-Temperature-Control/) | Three heater zones reduced the final temperature spread from 28.65 °C to 2.86 °C. | [NikulWaferControl.m](03-Wafer-Temperature-Control/NikulWaferControl.m) | [GIF](03-Wafer-Temperature-Control/WaferControl.gif) · [Video](03-Wafer-Temperature-Control/WaferControl.mp4) |
 | 04 | [UPS and emergency power](04-UPS-Emergency-Power/) | Pausing flexible work avoided a 15 s loss of critical power. | Private | [GIF](04-UPS-Emergency-Power/UPSReplay.gif) · [Video](04-UPS-Emergency-Power/UPSReplay.mp4) |
 | 05 | [Cleanroom air control](05-Semiconductor-Cleanroom-Control/) | Feedback kept room pressure positive, but the particle count exceeded the threshold for 48 s. | Private | [GIF](05-Semiconductor-Cleanroom-Control/Cleanroom.gif) · [Video](05-Semiconductor-Cleanroom-Control/Cleanroom.mp4) |
+| 06 | [Autonomous wafer handling robot](06-Autonomous-Wafer-Handling-Robot/) | Sensor feedback cut the three-wafer stress run from 21.4 s to 20.8 s. | Private | [GIF](06-Autonomous-Wafer-Handling-Robot/WaferRobot.gif) · [Video](06-Autonomous-Wafer-Handling-Robot/WaferRobot.mp4) |
 
 ## Running a simulation
 
